@@ -1,2 +1,25 @@
-# terraform-learning
-Terraform learning repository with hands-on labs, VMware home lab experiments, and Infrastructure as Code examples.
+# Terraform-Learning
+
+This repository contains my Terraform learning journey using a VMware-based home lab environment 
+
+**Goals**
+-- Learn Terraform fundamentals
+-- Understand Infrastructure as Code (IaC)
+-- Automate virtual machine provisioning
+-- Integrate Terraform with GitHub and CI/CD pipelines
+-- Build a reusable home lab deployment framework
+
+**Current Lab**
+-- VMware Workstation Pro
+-- Rocky Linux / Redhat Linux
+-- Windows
+-- VS Code
+-- GitHub
+
+**Progress**
+ Create GitHub repository
+ Install Terraform
+ Configure VS Code
+ Deploy first virtual machine
+ Create reusable Terraform modules
+ Integrate Jenkins pipeline
