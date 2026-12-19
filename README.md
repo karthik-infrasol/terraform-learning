@@ -19,8 +19,8 @@ This repository contains my Terraform learning journey using a VMware-based home
 
 ## Progress
 - [x] Create GitHub repository
-- [ ] Install Terraform
-- [ ] Configure VS Code
+- [x] Install Terraform
+- [x] Configure VS Code
 - [ ] Deploy first virtual machine
 - [ ] Create reusable Terraform modules
 - [ ] Integrate Jenkins pipeline
